@@ -1,0 +1,94 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <title></title>
+    <link href="../css/StyleSheet2.css" rel="stylesheet" />
+
+</head>
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="HtmlPage3.html" id="k">אודות</a></li>
+                <li><a href="HtmlPage2.html" id="k">|&nbsp; &nbsp; קטלוג רכבים</a></li>
+                <li> <a href="HtmlPage4.html" id="k">|&nbsp; &nbsp; תצוגה</a></li>
+                <li><a href="HtmlPage5.html" id="k">|&nbsp; &nbsp;הרשם כמנוי</a></li>
+                <li id="movingImage">
+                    <img src="../imag/giphy (10).gif" />
+                </li>
+            </ul>
+        </nav>
+    </header>
+   
+        <form action="DONE.html">
+            <div class="details">
+                <fieldset>
+                    <legend>פרטים אישיים</legend>
+                    <div class="p">
+                        שם:<br />
+                        <input type="text" name="firstName" required="required" /><br />
+                        משפחה:<br />
+                        <input type="text" name="lastName" /><br />
+                        תאריך לידה:<br />
+                        <input type="date" name="bdate" required="required" /><br />
+                        ת.ז.:<br />
+                        <input type="text" name="id" maxlength="9" required="required" /><br />
+                        <input type="radio" name="israel" value="אזרח ישראל" />אזרח ישראל<br /><br />
+                        <input type="radio" name="israel" value="אזרח חוץ" />אזרח חוץ<br /><br />
+                    </div>
+                </fieldset>
+            </div>
+            <div class="details">
+                <fieldset>
+                    <legend>פרטי מגורים</legend>
+                    <div class="p">
+                        רחוב:<br />
+                        <input type="text" name="street" />
+                        עיר:<br />
+
+                        <select>
+                            <option>גבעתים</option>
+                            <option>פתח תקוה</option>
+                            <option>בני ברק</option>
+                            <option>תל אביב</option>
+                            <option>קרית אונו</option>
+                        </select><br />
+                        שכונה:<br />
+                        <input type="text" name="naberhood" maxlength="9" required="required" /><br />
+                    </div>
+                </fieldset>
+            </div>
+            <div class="details">
+                <fieldset>
+                    <legend>פרטי התקשרות</legend>
+                    <div class="p">
+                        דואר אלקטרוני:<br />
+                        <input type="email" name="email" required="required" /><br />
+                        טלפון נייד:<br />
+                        <input type="tel" name="tel1" maxlength="10" required="required" /><br />
+                        טלפון נייד נוסף:<br />
+                        <input type="tel" name="tel2" maxlength="10" /><br />
+                        טלפון:<br />
+                        <input type="tel" name="tel3" maxlength="9" /><br />
+                    </div>
+                </fieldset>
+                <fieldset>
+                    <legend>אחר</legend>
+                    <div class="p">
+                        צרף רשיון נהיגה:
+                        <input type="file" name="file" required="required" /><br />
+                        בחר סיסמא:<br />
+                        <input type="password" name="pass" required="required" maxlength="10" />
+                    </div>
+                </fieldset>
+            </div><br />
+            <fieldset class="end">
+                <input type="reset" value="איפוס" />
+                <input type="submit" value="סיום" />
+
+            </fieldset>
+        </form>
+
+    </body>
+</html>

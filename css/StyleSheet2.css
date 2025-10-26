@@ -1,0 +1,339 @@
+﻿body {
+    background-color: rgb(242,242,246);
+}
+
+nav {
+    width: 100%;
+    height: 5vh;
+    direction: rtl;
+    font-size: 50%;
+    top: 0%;
+    display: flex;
+    /*justify-content: space-evenly;*/
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+}
+
+    nav ul {
+        display: flex;
+        column-gap: 20px;
+        flex-direction: row;
+        list-style-type: none;
+        align-items: center;
+        width: 60em;
+    }
+
+        nav ul li {
+            display: flex;
+            flex-direction: row;
+            flex-grow: 1;
+        }
+
+            nav ul li a {
+                text-decoration: none;
+                font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+                color: darkblue;
+                font-size: 20px
+            }
+
+
+
+@media screen and (max-width:1000px) {
+}
+
+header {
+    margin-top: 2%;
+    display: flex;
+    flex-direction: column;
+    background-color: white;
+    width: 100%;
+    height: 8vh;
+    justify-content: center;
+    position: fixed;
+    flex-wrap: wrap;
+    z-index: 9999999;
+    line-height: 650%;
+}
+
+#movingImage img {
+    width: 10%;
+    height: 60%;
+    margin-top: 2vh;
+    margin-left: 94vw;
+}
+
+@keyframes moveRight {
+    0% {
+        right: 0%;
+    }
+
+    25% {
+        right: 25%
+    }
+
+    50% {
+        right: 50%
+    }
+
+    100% {
+        right: 100%
+    }
+}
+
+#movingImage {
+    position: absolute;
+    animation: moveRight 7s infinite;
+}
+
+input[type=text], [type=number], [type=date], [type=email], [type=tel], [type=file], [type=password] {
+    padding: 13px;
+    color: darkblue;
+    text-align: center;
+    margin: 9px 9px 9px 9px;
+    width: 440px;
+    height: 27px;
+}
+
+input[type=radio] {
+    float: right;
+    padding: 8px;
+}
+
+input[type=reset], [type=submit] {
+    cursor: pointer;
+    background-color: darkblue;
+    border: none;
+    font-size: 20px;
+    color: white;
+    padding: 13px;
+    text-align: center;
+    overflow: hidden;
+    float: right;
+    width: 100%;
+    color: white;
+    padding: 14px 20px;
+    margin: 8px 0;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+    input[type=reset]:hover, [type=submit]:hover {
+        opacity: 0.8;
+        transition: 0.3s;
+    }
+
+select {
+    padding: 13px;
+    color: darkblue;
+    text-align: center;
+    margin: 9px 9px 9px 9px;
+    width: 470px;
+    height: 60px;
+}
+
+option {
+    padding: 13px;
+    color: darkblue;
+    text-align: center;
+    margin: 9px 9px 9px 9px;
+    width: 470px;
+    height: 60px;
+}
+
+fieldset {
+    border-color: darkblue;
+    width: 380px;
+    margin: auto;
+    margin-top: 80px;
+    border-radius: 4px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 20px;
+}
+
+legend {
+    color: darkblue;
+    font-size: 20px;
+}
+
+.details {
+    color: darkblue;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    text-align: right;
+    width: 550px;
+    margin: auto;
+}
+
+form {
+    margin: auto;
+    padding: 20px;
+}
+
+.p {
+    padding: 15px;
+}
+
+.end {
+    width: 550px;
+    margin-top: 0;
+    border: none;
+}
+
+@media only screen and (max-width: 700px) {
+    fieldset {
+        width: 260px;
+    }
+
+    .details {
+        width: 430px;
+    }
+
+    input[type=text], [type=number], [type=date], [type=email], [type=tel], [type=file], [type=password] {
+        width: 320px;
+    }
+
+    .end {
+        width: 430px;
+    }
+
+    select {
+        width: 350px;
+    }
+}
+
+#a {
+    text-align: center;
+    width: 100px;
+    height: 100px;
+    background: midnightblue;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 20px;
+    color: white;
+    padding: 10px;
+    margin: auto;
+    -webkit-transition: width 3s;
+    -webkit-transition-delay: 1s;
+    transition: width 3s;
+    transition-delay: 1s;
+}
+
+    #a:hover {
+        width: 300px;
+    }
+
+body {
+    background-color: white;
+}
+
+.a {
+    text-decoration: none;
+    color: white;
+}
+.bb {
+    position: absolute;
+    height: 10%;
+    margin-bottom: 0%;
+    margin-top: 8.5%;
+    left: 41%;
+    margin-right: 0px;
+}
+
+.tl {
+    position: absolute;
+    height: 10%;
+    margin-bottom: 0%;
+    margin-top: 12%;
+    left: 13.5%;
+    margin-right: 0px;
+}
+
+.ono {
+    position: absolute;
+    height: 10%;
+    margin-bottom: 0%;
+    margin-top: 29.5%;
+    left: 55.5%;
+    margin-right:;
+}
+
+.pet {
+    position: absolute;
+    height: 10%;
+    margin-bottom: 0%;
+    margin-top: 6.5%;
+    left: 71%;
+    margin-right: 0px;
+}
+
+.gav {
+    position: absolute;
+    height: 10%;
+    margin-bottom: 0%;
+    margin-top: 21.5%;
+    left: 25.5%;
+    margin-right: 0px;
+}
+
+.map {
+    position: relative;
+    height: 100%;
+    width: 100%;
+    z-index: -1;
+}
+
+.address {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: darkblue;
+    font-size: 4vh;
+    text-align: right;
+    margin-top: 55vh;
+}
+
+@media screen and (max-width: 1200px) {
+
+    .bb {
+        height: 3%;
+        
+        margin-top: 55.5%;
+       
+    }
+
+    .tl {
+        height: 3%;
+        margin-top: 59%;
+    }
+
+    .ono {
+        height: 3%;
+        margin-top: 77.5%;
+    }
+
+    .pet {
+        height: 3%;
+        margin-top: 53%;
+    }
+
+    .gav {
+        height: 3%;
+        margin-top: 69%;
+    }
+
+    .map {
+        margin-top: 50%;
+    }
+}
+iframe {
+    width: 33vw;
+    height: 10vh;  
+ 
+}
+p {
+    background-color: darkblue;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: white;
+    font-size: 20px;
+}

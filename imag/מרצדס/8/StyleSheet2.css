@@ -1,0 +1,28 @@
+﻿body {
+}
+img {
+    width: 40%;
+    height: 40%;
+    margin-top: 10vh;
+    margin-left: 30vw;
+}
+.all {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    align-content: space-around;
+    flex-direction: row-reverse;
+}
+/*.brand {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
+    grid-column-gap: 1.6vw;
+}
+
+@media screen and (max-width:1000px) {
+    .brand {
+        grid-template-columns: 1fr 1fr 1fr;
+    }
+}
+*/
